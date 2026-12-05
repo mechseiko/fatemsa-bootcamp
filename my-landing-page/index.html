@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Codefest 2027 — a design and technology event in Lagos.">
-  <title>Codefest 2027 — Event Landing Page</title>
+  <meta name="description" content="Portfolio of a Software Engineering Student and Frontend Developer.">
+  <meta name="theme-color" content="#FFE7EF">
+  <title>Portfolio | Software Engineering Student &amp; Frontend Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
@@ -12,147 +13,210 @@
 </head>
 <body>
   <div class="page-shell">
-    <nav class="navbar" aria-label="Main navigation">
-      <a class="brand" href="#top" aria-label="Codefest home">
-        <span class="brand-mark" aria-hidden="true">C</span>
-        <span>CODEFEST</span>
-      </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
-        <span></span><span></span>
-      </button>
-      <div class="nav-links" id="nav-links">
-        <a href="#about">About</a>
-        <a href="#schedule">Schedule</a>
-        <a href="#speakers">Speakers</a>
-      </div>
-      <a class="nav-ticket" href="#tickets">Get tickets <span aria-hidden="true">↗</span></a>
-    </nav>
+    <header>
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="Portfolio home">
+          <span class="brand-mark" aria-hidden="true">MP</span>
+          <span>My PORTFOLIO</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#journey">Journey</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
 
     <main id="top">
-      <section class="hero" id="about">
+      <section class="hero" aria-labelledby="hero-heading">
         <div class="hero-copy">
-          <p class="eyebrow"><span></span> Lagos, Nigeria · 2027</p>
-          <h1>Ideas move<br><em>the world.</em></h1>
-          <p class="hero-description">Three days of conversations, ideas, and meaningful connections shaping the future of design and technology.</p>
+          <p class="eyebrow"><span></span> Software Engineering Student</p>
+          <h1 id="hero-heading">Hello, I’m<br><em>Asiah Abdussalam.</em></h1>
+          <p class="hero-title">Software Engineering Student &amp; Frontend Developer</p>
+          <p class="hero-description">I’m focused on frontend development, building my skills through personal projects, and currently learning JavaScript.</p>
           <div class="hero-actions">
-            <a class="primary-button" href="#tickets">Reserve your seat <span aria-hidden="true">↗</span></a>
-            <a class="text-button" href="#schedule">View schedule <span aria-hidden="true">↓</span></a>
+            <a class="primary-button" href="#projects">Explore my projects <span aria-hidden="true">↘</span></a>
+            <a class="text-button" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
           </div>
         </div>
 
-        <aside class="featured-card" aria-label="Featured event">
-          <div class="featured-top">
-            <span>Next up</span>
-            <span class="status-dot">Live countdown</span>
+        <aside class="intro-card" aria-label="Current learning focus">
+          <div class="intro-card-top">
+            <span>Current focus</span>
+            <span class="focus-indicator">In progress</span>
           </div>
-          <div class="featured-body">
-            <p class="featured-label">Opening keynote</p>
-            <h2>The Future<br>Starts Here</h2>
+          <div class="intro-graphic" aria-hidden="true">
+            <span class="graphic-orbit orbit-one"></span>
+            <span class="graphic-orbit orbit-two"></span>
+            <span class="graphic-core">&lt;/&gt;</span>
           </div>
-          <div class="countdown" data-event-date="2027-02-14T09:00:00+01:00" aria-live="polite">
-            <div><strong data-days>00</strong><span>Days</span></div>
-            <div><strong data-hours>00</strong><span>Hours</span></div>
-            <div><strong data-minutes>00</strong><span>Minutes</span></div>
-            <div><strong data-seconds>00</strong><span>Seconds</span></div>
+          <div class="intro-card-bottom">
+            <p>Learning</p>
+            <h2>JavaScript</h2>
+            <span>Frontend development</span>
           </div>
         </aside>
       </section>
 
-      <section class="event-strip" aria-label="Event information">
-        <div class="event-detail">
-          <span class="detail-icon" aria-hidden="true">◇</span>
-          <div><small>Date</small><strong>14–16 Feb, 2027</strong></div>
+      <section class="about-section content-section" id="about" aria-labelledby="about-heading">
+        <div class="section-intro">
+          <p class="eyebrow"><span></span> A little about me</p>
+          <h2 id="about-heading">About me.<br><em>Focused on frontend.</em></h2>
         </div>
-        <div class="event-detail">
-          <span class="detail-icon pin-icon" aria-hidden="true">⌖</span>
-          <div><small>Location</small><strong>Landmark Centre, Lagos</strong></div>
-        </div>
-        <div class="event-detail">
-          <span class="detail-icon" aria-hidden="true">◷</span>
-          <div><small>Time</small><strong>9:00 AM — 6:00 PM</strong></div>
+        <div class="about-copy">
+          <p>I’m a Software Engineering student and Frontend Developer. I’m developing my skills in HTML, CSS, responsive web design, and JavaScript, and applying what I learn in personal projects.</p>
+          <p>This portfolio brings together the skills I’m building and the projects I’m working on. I’m currently learning JavaScript.</p>
+          <div class="about-facts">
+            <div><span>Focus</span><strong>Frontend development</strong></div>
+            <div><span>Currently learning</span><strong>JavaScript</strong></div>
+            <div><span>Design tool</span><strong>Figma</strong></div>
+          </div>
         </div>
       </section>
 
-      <section class="schedule-section" id="schedule">
+      <section class="skills-section content-section" id="skills" aria-labelledby="skills-heading">
         <div class="section-heading">
           <div>
-            <p class="eyebrow"><span></span> What’s next</p>
-            <h2>Event schedule</h2>
+            <p class="eyebrow"><span></span> What I work with</p>
+            <h2 id="skills-heading">Skills &amp; tools</h2>
           </div>
-          <p>Mark the moments that matter. Three experiences, one unforgettable week.</p>
+          <p>A growing toolkit for designing and building on the web.</p>
         </div>
+        <ul class="skill-list" aria-label="Skills">
+          <li><span class="skill-index">01</span><span>HTML</span><span class="skill-mark" aria-hidden="true">&lt;/&gt;</span></li>
+          <li><span class="skill-index">02</span><span>CSS</span><span class="skill-mark" aria-hidden="true">#</span></li>
+          <li><span class="skill-index">03</span><span>JavaScript <small>Currently learning</small></span><span class="skill-mark" aria-hidden="true">JS</span></li>
+          <li><span class="skill-index">04</span><span>Git &amp; GitHub</span><span class="skill-mark" aria-hidden="true">↗</span></li>
+          <li><span class="skill-index">05</span><span>Responsive Web Design</span><span class="skill-mark" aria-hidden="true">◫</span></li>
+          <li><span class="skill-index">06</span><span>Figma</span><span class="skill-mark" aria-hidden="true">◈</span></li>
+        </ul>
+      </section>
 
-        <div class="event-grid">
-          <article class="event-card">
-            <div class="card-number">01</div>
-            <div class="card-content">
-              <p class="card-date">FEB 14 · 09:00</p>
-              <h3>Opening and Keynote</h3>
-              <p>The big ideas setting the tone for three days of possibility.</p>
+      <section class="projects-section content-section" id="projects" aria-labelledby="projects-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span></span> Selected work</p>
+            <h2 id="projects-heading">Featured projects</h2>
+          </div>
+          <p>A selection of projects. Project links can be added when available.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-card-featured">
+            <div class="project-visual visual-myday" aria-hidden="true">
+              <span class="visual-window"><i></i><i></i><i></i></span>
+              <span class="visual-panel panel-one"></span>
+              <span class="visual-panel panel-two"></span>
+              <span class="visual-panel panel-three"></span>
             </div>
-            <div class="mini-countdown countdown" data-event-date="2027-02-14T09:00:00+01:00">
-              <div><strong data-days>00</strong><span>Days</span></div>
-              <div><strong data-hours>00</strong><span>Hrs</span></div>
-              <div><strong data-minutes>00</strong><span>Min</span></div>
+            <div class="project-meta"><span>01</span><span>Project</span></div>
+            <h3>MyDay</h3>
+            <p>Student Productivity App</p>
+            <p>A student productivity application designed to help students organise their daily tasks, academic schedules, study sessions and spiritual routines.</p>
+            <span class="project-link-placeholder">Coming Soon</span>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-verdant" aria-hidden="true">
+              <span class="visual-leaf leaf-one"></span>
+              <span class="visual-leaf leaf-two"></span>
+              <span class="visual-product"></span>
+              <span class="visual-base"></span>
+            </div>
+            <div class="project-meta"><span>02</span><span>Project</span></div>
+            <h3>Verdant</h3>
+            <p>E-commerce Website</p>
+            <div class="project-actions">
+              <a class="primary-button" href="https://verdant-nhu33aegg-ashkun.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">↗</span></a>
+              <a class="project-secondary-button" href="https://github.com/asiahabdussalam-eng/verdant" target="_blank" rel="noopener noreferrer">View Code <span aria-hidden="true">↗</span></a>
             </div>
           </article>
-
-          <article class="event-card">
-            <div class="card-number">02</div>
-            <div class="card-content">
-              <p class="card-date">FEB 15 · 11:30</p>
-              <h3>Hands on sessions</h3>
-              <p>Get hands-on experience with the latest tools and techniques.</p>
+          <article class="project-card">
+            <div class="project-visual visual-portfolio" aria-hidden="true">
+              <span class="portfolio-window">
+                <i></i>
+                <b></b>
+                <b></b>
+                <b></b>
+              </span>
+              <span class="portfolio-spark"></span>
             </div>
-            <div class="mini-countdown countdown" data-event-date="2027-02-15T11:30:00+01:00">
-              <div><strong data-days>00</strong><span>Days</span></div>
-              <div><strong data-hours>00</strong><span>Hrs</span></div>
-              <div><strong data-minutes>00</strong><span>Min</span></div>
-            </div>
+            <div class="project-meta"><span>03</span><span>In progress</span></div>
+            <h3>Personal Portfolio</h3>
+            <p>Current project</p>
+            <span class="project-link-placeholder">Project link: current page</span>
           </article>
-
-          <article class="event-card">
-            <div class="card-number">03</div>
-            <div class="card-content">
-              <p class="card-date">FEB 16 · 17:00</p>
-              <h3>Pitching, Highlights and Closing</h3>
-              <p>Present your ideas, showcase your work, and wrap up the event.</p>
+          <article class="project-card project-card-oau-hast">
+            <div class="project-visual visual-portfolio" aria-hidden="true">
+              <span class="portfolio-window">
+                <i></i>
+                <b></b>
+                <b></b>
+                <b></b>
+              </span>
+              <span class="portfolio-spark"></span>
             </div>
-            <div class="mini-countdown countdown" data-event-date="2027-02-16T17:00:00+01:00">
-              <div><strong data-days>00</strong><span>Days</span></div>
-              <div><strong data-hours>00</strong><span>Hrs</span></div>
-              <div><strong data-minutes>00</strong><span>Min</span></div>
+            <div class="project-meta"><span>04</span><span>Project</span></div>
+            <h3>OAU-HAST</h3>
+            <p class="project-category">Student Accommodation Platform</p>
+            <p class="project-description">An AI-assisted web application designed to help OAU students discover, filter, compare and save accommodation options around the university.</p>
+            <div class="project-actions">
+              <a class="primary-button" href="https://proof-twirl-51106016.figma.site" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">↗</span></a>
+              <a class="project-secondary-button" href="https://github.com/asiahabdussalam-eng/OAU-HAST" target="_blank" rel="noopener noreferrer">View Code <span aria-hidden="true">↗</span></a>
             </div>
           </article>
         </div>
       </section>
 
-      <section class="ticket-section" id="tickets">
-        <p class="eyebrow"><span></span> Join us</p>
-        <h2>Be part of this experience.</h2>
-        <a class="primary-button" href="#ticket-form">Get your ticket <span aria-hidden="true">↗</span></a>
+      <section class="journey-section content-section" id="journey" aria-labelledby="journey-heading">
+        <div class="journey-heading">
+          <p class="eyebrow"><span></span> Experience &amp; learning</p>
+          <h2 id="journey-heading">Building my<br><em>frontend foundations.</em></h2>
+          <p>This section reflects my current learning focus, not employment history.</p>
+        </div>
+        <div class="journey-list">
+          <article class="journey-item">
+            <span class="journey-number">01</span>
+            <div><h3>Web foundations</h3><p>HTML &amp; CSS</p></div>
+            <span class="journey-state">Skill</span>
+          </article>
+          <article class="journey-item">
+            <span class="journey-number">02</span>
+            <div><h3>Responsive layouts</h3><p>Responsive Web Design</p></div>
+            <span class="journey-state">Skill</span>
+          </article>
+          <article class="journey-item">
+            <span class="journey-number">03</span>
+            <div><h3>JavaScript</h3><p>Currently learning</p></div>
+            <span class="journey-state state-learning">Learning</span>
+          </article>
+        </div>
       </section>
 
-      <section class="registration-section" aria-labelledby="registration-heading">
+      <section class="contact-section" id="contact" aria-labelledby="contact-heading">
         <div>
-          <p class="eyebrow"><span></span> Save your spot</p>
-          <h2 id="registration-heading">Join Codefest 2027.</h2>
-          <p class="registration-description">Leave your details and we’ll be in touch with your ticket information.</p>
+          <p class="eyebrow"><span></span> Contact</p>
+          <h2 id="contact-heading">Let’s connect.</h2>
+          <p class="contact-description">Contact me by email or find me on GitHub and LinkedIn.</p>
         </div>
-        <form class="ticket-form" id="ticket-form">
-          <label for="ticket-name">Full name</label>
-          <input id="ticket-name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
-          <label for="ticket-email">Email address</label>
-          <input id="ticket-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
-          <button class="primary-button" type="submit">Request my ticket <span aria-hidden="true">↗</span></button>
-          <p class="ticket-confirmation" id="ticket-confirmation" role="status" aria-live="polite"></p>
-        </form>
+        <div class="contact-details">
+          <p><span>Email</span><strong><a href="mailto:asiahabdussalam@gmail.com">asiahabdussalam@gmail.com</a></strong></p>
+          <p><span>GitHub</span><strong><a href="https://github.com/asiahabdussalam-eng" target="_blank" rel="noopener noreferrer">https://github.com/asiahabdussalam-eng</a></strong></p>
+          <p><span>LinkedIn</span><strong><a href="https://www.linkedin.com/in/asiah-abdussalam-0a7b34370/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/asiah-abdussalam-0a7b34370/</a></strong></p>
+        </div>
       </section>
     </main>
 
     <footer>
-      <a class="brand" href="#top"><span class="brand-mark">C</span><span>CODEFEST</span></a>
-      <p>© 2027 Codefest Events</p>
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span>PORTFOLIO</span>
+      </a>
+      <p>© <span id="current-year">2026</span> Asiah Abdussalam.</p>
+      <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
     </footer>
   </div>
 
