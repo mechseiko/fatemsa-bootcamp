@@ -1,6 +1,42 @@
 // FILE: src/pages/ContactUS.jsx | SESSION 7
-// TEACHES: handling forms and controlled inputs in React with useState.
+// TEACHES: handling forms in React with useState + animating components with Framer Motion.
 import { useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+
+const containerVariants = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: { staggerChildren: 0.12 },
+  },
+};
+
+const fadeUpVariants = {
+  hidden: { opacity: 0, y: 20 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.45, ease: "easeOut" },
+  },
+};
+
+const cardLeftVariants = {
+  hidden: { opacity: 0, x: -24 },
+  visible: {
+    opacity: 1,
+    x: 0,
+    transition: { duration: 0.5, ease: "easeOut" },
+  },
+};
+
+const cardRightVariants = {
+  hidden: { opacity: 0, x: 24 },
+  visible: {
+    opacity: 1,
+    x: 0,
+    transition: { duration: 0.5, ease: "easeOut" },
+  },
+};
 
 function ContactUS() {
   const [formData, setFormData] = useState({
@@ -23,21 +59,42 @@ function ContactUS() {
   }
 
   return (
-    <main className="page">
-      <h1>Contact Us</h1>
-      <p className="muted">Have questions about the bootcamp or sessions? Reach out to our team.</p>
+    <motion.main
+      className="page"
+      variants={containerVariants}
+      initial="hidden"
+      animate="visible"
+    >
+      <motion.h1 variants={fadeUpVariants}>Contact Us</motion.h1>
+      <motion.p className="muted" variants={fadeUpVariants}>
+        Have questions about the bootcamp or sessions? Reach out to our team.
+      </motion.p>
 
       <div className="contact-layout">
-        <section className="card contact-card">
+        <motion.section
+          className="card contact-card"
+          variants={cardLeftVariants}
+          whileHover={{ y: -3 }}
+          transition={{ type: "spring", stiffness: 260, damping: 20 }}
+        >
           <h2>Send a Message</h2>
-          {submitted && (
-            <div className="alert-success">
-              Thank you! Your message has been received. We will get back to you soon.
-            </div>
-          )}
+
+          <AnimatePresence>
+            {submitted && (
+              <motion.div
+                className="alert-success"
+                initial={{ opacity: 0, y: -10, scale: 0.96 }}
+                animate={{ opacity: 1, y: 0, scale: 1 }}
+                exit={{ opacity: 0, y: -10, scale: 0.96 }}
+                transition={{ duration: 0.3 }}
+              >
+                Thank you! Your message has been received. We will get back to you soon.
+              </motion.div>
+            )}
+          </AnimatePresence>
 
           <form className="contact-form" onSubmit={handleSubmit}>
-            <label className="form-group">
+            <motion.label className="form-group" variants={fadeUpVariants}>
               <span>Name</span>
               <input
                 type="text"
@@ -47,9 +104,9 @@ function ContactUS() {
                 placeholder="Your full name"
                 required
               />
-            </label>
+            </motion.label>
 
-            <label className="form-group">
+            <motion.label className="form-group" variants={fadeUpVariants}>
               <span>Email</span>
               <input
                 type="email"
@@ -59,9 +116,9 @@ function ContactUS() {
                 placeholder="you@example.com"
                 required
               />
-            </label>
+            </motion.label>
 
-            <label className="form-group">
+            <motion.label className="form-group" variants={fadeUpVariants}>
               <span>Subject</span>
               <input
                 type="text"
@@ -71,9 +128,9 @@ function ContactUS() {
                 placeholder="What is this regarding?"
                 required
               />
-            </label>
+            </motion.label>
 
-            <label className="form-group">
+            <motion.label className="form-group" variants={fadeUpVariants}>
               <span>Message</span>
               <textarea
                 name="message"
@@ -83,34 +140,46 @@ function ContactUS() {
                 placeholder="Write your message here..."
                 required
               />
-            </label>
+            </motion.label>
 
-            <button type="submit">Send Message</button>
+            <motion.button
+              type="submit"
+              whileHover={{ scale: 1.03 }}
+              whileTap={{ scale: 0.96 }}
+              transition={{ type: "spring", stiffness: 400, damping: 18 }}
+            >
+              Send Message
+            </motion.button>
           </form>
-        </section>
+        </motion.section>
 
-        <aside className="card contact-info">
+        <motion.aside
+          className="card contact-info"
+          variants={cardRightVariants}
+          whileHover={{ y: -3 }}
+          transition={{ type: "spring", stiffness: 260, damping: 20 }}
+        >
           <h2>Get in Touch</h2>
           <p className="muted">We usually respond within 1–2 business days.</p>
-          <div className="info-item">
+          <motion.div className="info-item" whileHover={{ x: 4 }}>
             <strong>Email</strong>
             <p>support@fatemsa.org</p>
-          </div>
-          <div className="info-item">
+          </motion.div>
+          <motion.div className="info-item" whileHover={{ x: 4 }}>
             <strong>Phone</strong>
             <p>+1 (555) 234-5678</p>
-          </div>
-          <div className="info-item">
+          </motion.div>
+          <motion.div className="info-item" whileHover={{ x: 4 }}>
             <strong>Location</strong>
             <p>123 Bootcamp Way, Tech City</p>
-          </div>
-          <div className="info-item">
+          </motion.div>
+          <motion.div className="info-item" whileHover={{ x: 4 }}>
             <strong>Hours</strong>
             <p>Mon – Fri: 9:00 AM – 5:00 PM</p>
-          </div>
-        </aside>
+          </motion.div>
+        </motion.aside>
       </div>
-    </main>
+    </motion.main>
   );
 }
 
