@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Moriam | My Portfolio</title>
+
+    <meta name="description" content="Personal portfolio of Moriam, an aspiring software engineer passionate about technology and web development.">
+
+    <link rel="stylesheet" href="my.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#home" class="logo">Moriam.</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="intro">
+                HELLO, WELCOME TO MY PORTFOLIO
+            </p>
+
+            <h1>
+                Hi, I'm <span>Moriam</span>
+            </h1>
+
+            <h2>Aspiring Software Engineer</h2>
+
+            <p class="description">
+                I am a Software Engineering student passionate
+                about technology, creativity and building
+                solutions that make a difference.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="btn">
+                    View My Work
+                </a>
+
+                <a href="#contact" class="btn secondary">
+                    Contact Me
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+                <img src="images/image.jpg" alt="Moriam's Profile Picture">
+            </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about section" id="about">
+
+        <h2>About <span>Me</span></h2>
+
+        <p>
+            I am an aspiring Software Engineer with a strong
+            interest in web development and cybersecurity.
+            I enjoy learning new technologies, developing my
+            skills and working on projects that solve
+            real-life problems.
+
+            My goal is to continuously grow as a developer
+            and use technology to create meaningful solutions.
+        </p>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section class="skills section" id="skills">
+
+        <h2>My <span>Skills</span></h2>
+
+        <div class="skill-list">
+
+            <div>HTML</div>
+
+            <div>CSS</div>
+
+            <div>Git & GitHub</div>
+
+            <div>Responsive Design</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects section" id="projects">
+
+        <h2>My <span>Projects</span></h2>
+
+        <div class="project-card">
+
+            <h3>SolarMatch</h3>
+
+            <p>
+                A frontend project designed to help users
+                discover suitable solar energy solutions.
+            </p>
+
+        </div>
+
+        <div class="project-card">
+
+            <h3>Calculator App</h3>
+
+            <p>
+                A calculator application designed to perform
+                basic mathematical operations.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section" id="contact">
+
+        <h2>Get In <span>Touch</span></h2>
+
+        <p>
+            I'd love to connect with you!
+            Feel free to reach out through any of my platforms.
+        </p>
+
+        <div class="contact-info">
+
+            <!-- EMAIL -->
+            <div class="contact-card">
+
+                <h3>Email</h3>
+
+                <p>moriamadisa@gmail.com</p>
+
+                <a href="mailto:moriamadisa@gmail.com">
+                    Send Me an Email
+                </a>
+
+            </div>
+
+
+            <!-- GITHUB -->
+            <div class="contact-card">
+
+                <h3>GitHub</h3>
+
+                <p>github.com/moriamadisa61-cell</p>
+
+                <a href="https://github.com/moriamadisa61-cell"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Visit My GitHub
+                </a>
+
+            </div>
+
+
+            <!-- LINKEDIN -->
+            <div class="contact-card">
+
+                <h3>LinkedIn</h3>
+
+                <p>linkedin.com/in/moriam-adisa-3347873b1</p>
+
+                <a href="https://www.linkedin.com/in/moriam-adisa-3347873b1"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Connect With Me
+                </a>
+
+            </div>
+
+        </div>
+
+        <form id="contact-form" class="contact-form">
+            <input type="text" name="name" placeholder="Your name" autocomplete="name" required>
+            <input type="email" name="email" placeholder="Your email" autocomplete="email" required>
+            <textarea name="message" placeholder="Your message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+        <p id="form-status" role="status"></p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            &copy; 2026 Moriam. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
