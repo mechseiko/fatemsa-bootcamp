@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Spendly is a fictional student budgeting platform for smarter spending, budgeting, savings, and financial insights.">
+  <title>Spendly — Make your money work smarter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Spendly home">
+        <span class="brand-symbol" aria-hidden="true">S</span>
+        <span>Spendly</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+
+      <a class="button button-small nav-cta" href="#waitlist">Join Waitlist <span aria-hidden="true">→</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span aria-hidden="true">✓</span> Smart Finance. Brighter Future.</div>
+        <h1 id="hero-title">Make your<br>money work<br><span>smarter.</span></h1>
+        <p class="hero-lead">Take control of your spending, build better financial habits, and make every naira count with Spendly.</p>
+        <div class="hero-actions">
+          <a class="button" href="#waitlist">Join the Waitlist <span aria-hidden="true">→</span></a>
+          <a class="button button-outline" href="#features">Explore Features <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="trust-line"><span aria-hidden="true">⊙</span> Your data is safe with us.</p>
+      </div>
+
+      <div class="dashboard-stage reveal" aria-label="Spendly product dashboard preview">
+        <div class="dashboard-shape shape-left" aria-hidden="true"></div>
+        <div class="dashboard-shape shape-right" aria-hidden="true"></div>
+        <div class="dashboard">
+          <aside class="dashboard-sidebar" aria-label="Dashboard preview navigation">
+            <div class="mini-brand"><span class="brand-symbol">S</span><strong>Spendly</strong></div>
+            <div class="side-nav">
+              <span class="selected"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/><path d="M9 20v-6h6v6"/></svg>Dashboard</span>
+              <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v12H4z"/><path d="M8 7V5h8v2M8 12h8"/></svg>Transactions</span>
+              <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Budget</span>
+              <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M8 12h8"/></svg>Savings Goals</span>
+              <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 13l3 3 8-9"/><path d="M15 7h5v5"/></svg>Insights</span>
+            </div>
+          </aside>
+
+          <div class="dashboard-main">
+            <div class="dashboard-top">
+              <div><span class="dash-kicker">OVERVIEW</span><h2>Good morning, Timi</h2></div>
+              <div class="profile"><span>TA</span><i></i></div>
+            </div>
+
+            <div class="dashboard-grid">
+              <article class="dash-card balance-card">
+                <div class="dash-card-title"><span>Available Balance</span><b>•••</b></div>
+                <strong>₦85,400</strong>
+                <div class="balance-chart" aria-hidden="true">
+                  <svg viewBox="0 0 260 55" preserveAspectRatio="none"><path d="M0 44 C25 42,38 24,58 31 S90 48,112 33 S145 39,165 20 S205 28,260 5"/><path class="chart-area" d="M0 44 C25 42,38 24,58 31 S90 48,112 33 S145 39,165 20 S205 28,260 5 L260 55 L0 55Z"/></svg>
+                </div>
+              </article>
+
+              <article class="dash-card monthly-card">
+                <div class="dash-card-title"><span>Monthly Spending</span><span class="green-text">− ₦3,500</span></div>
+                <strong>₦64,600</strong>
+                <div class="small-bar"><span></span></div>
+                <small>54% of budget used</small>
+              </article>
+
+              <article class="dash-card budget-card">
+                <div class="dash-card-title"><span>Monthly Budget</span><b>54%</b></div>
+                <strong>₦120,000</strong>
+                <div class="mini-progress"><span></span></div>
+              </article>
+
+              <article class="dash-card savings-card">
+                <div class="dash-card-title"><span>Savings Goal</span><span>80%</span></div>
+                <strong>₦50,000</strong>
+                <div class="goal-ring" role="img" aria-label="Savings goal 80 percent complete"><span>80<small>%</small></span></div>
+              </article>
+
+              <article class="dash-card transactions-card">
+                <div class="dash-card-title"><span>Recent Transactions</span><a href="#features">View all</a></div>
+                <div class="transaction"><i class="transaction-icon groceries" aria-hidden="true">G</i><div><strong>Groceries</strong><small>Today, Supermarket</small></div><b>−₦12,500</b></div>
+                <div class="transaction"><i class="transaction-icon transport" aria-hidden="true">T</i><div><strong>Transportation</strong><small>Today, Bus fare</small></div><b>−₦1,200</b></div>
+              </article>
+
+              <article class="dash-card spending-card">
+                <div class="dash-card-title"><span>Spending Breakdown</span><small>October</small></div>
+                <div class="breakdown">
+                  <div class="donut" role="img" aria-label="Groceries 40 percent, transport 30 percent, shopping 20 percent, other 10 percent"><span>₦64.6k<small>Total</small></span></div>
+                  <div class="legend">
+                    <span><i class="lime"></i>Groceries <b>40%</b></span>
+                    <span><i class="yellow"></i>Transport <b>30%</b></span>
+                    <span><i class="blue"></i>Shopping <b>20%</b></span>
+                    <span><i class="gray"></i>Other <b>10%</b></span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits-strip" aria-label="Spendly benefits">
+      <div class="container benefit-list">
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 13l3 3 8-9"/><path d="M15 7h5v5"/></svg><span>Better money habits start with better visibility.</span></div>
+        <ul>
+          <li><strong>Track</strong><small>Expenses</small></li>
+          <li><strong>Set</strong><small>Budgets</small></li>
+          <li><strong>Reach</strong><small>Goals</small></li>
+          <li><strong>Build</strong><small>Wealth</small></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section features-section container" id="features" aria-labelledby="features-title">
+      <div class="features-heading reveal">
+        <h2 id="features-title">Powerful features for smarter spending.</h2>
+        <p>Everything you need to take control of your finances, all in one place.</p>
+        <a class="button button-outline button-small" href="#waitlist">Explore All Features <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V4M19 20v-7"/><path d="M3 20h18"/></svg></div>
+          <h3>Expense Tracking</h3>
+          <p>Understand exactly where your money goes.</p>
+          <small>Monitor your transactions and spending habits.</small>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M8 14h3M8 17h7"/></svg></div>
+          <h3>Smart Budgeting</h3>
+          <p>Set realistic budgets.</p>
+          <small>Track your spending against your budget.</small>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4V2M20 12h2M12 20v2M4 12H2"/></svg></div>
+          <h3>Savings Goals</h3>
+          <p>Build consistent saving habits.</p>
+          <small>Monitor your progress towards financial goals.</small>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 22h4M8 14a7 7 0 1 1 8 0c-1 1-1 2-1 2H9s0-1-1-2Z"/><path d="M12 7v4l3 2"/></svg></div>
+          <h3>Spending Insights</h3>
+          <p>Get useful insights into your financial habits.</p>
+          <small>Make more informed financial decisions.</small>
+        </article>
+      </div>
+    </section>
+
+    <section class="section how-section" id="how-it-works" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-heading reveal"><h2 id="how-title">Take control in three simple steps.</h2><p>Get started with Spendly in minutes.</p></div>
+        <div class="steps">
+          <article class="step-card reveal"><span class="step-number">1</span><h3>Get Started</h3><p>Create your Spendly account.</p></article>
+          <article class="step-card reveal"><span class="step-number">2</span><h3>Set Your Budget</h3><p>Define your monthly budget.</p></article>
+          <article class="step-card reveal"><span class="step-number">3</span><h3>Track Your Progress</h3><p>Monitor your financial habits.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pricing-section container" id="pricing" aria-labelledby="pricing-title">
+      <div class="pricing-heading reveal"><h2 id="pricing-title">Simple, transparent pricing.</h2><p>Choose the plan that fits your financial goals.</p></div>
+      <div class="pricing-grid">
+        <article class="price-card reveal">
+          <span class="plan-name">Free Plan</span>
+          <div class="price"><strong>₦0</strong><span>/month</span></div>
+          <a class="button button-outline" href="#waitlist">Get Started</a>
+          <ul>
+            <li>Basic expense tracking</li>
+            <li>Monthly budgeting</li>
+            <li>Spending overview</li>
+            <li>One savings goal</li>
+          </ul>
+        </article>
+        <article class="price-card popular reveal">
+          <span class="popular-label">Most Popular</span>
+          <span class="plan-name">Pro Plan</span>
+          <div class="price"><strong>₦1,500</strong><span>/month</span></div>
+          <a class="button" href="#waitlist">Join Waitlist</a>
+          <ul>
+            <li>Advanced spending insights</li>
+            <li>Multiple savings goals</li>
+            <li>Detailed reports</li>
+            <li>Advanced budgeting tools</li>
+          </ul>
+        </article>
+      </div>
+      <p class="pricing-note">Illustrative prices for this fictional product.</p>
+    </section>
+
+    <section class="waitlist-section" id="waitlist" aria-labelledby="waitlist-title">
+      <div class="container waitlist-inner reveal">
+        <div><span class="section-kicker">EARLY ACCESS</span><h2 id="waitlist-title">Be among the first to experience Spendly.</h2><p>Join the waitlist and be notified when Spendly is ready.</p></div>
+        <form class="waitlist-form" id="waitlist-form" novalidate>
+          <label class="sr-only" for="email">Email address</label>
+          <div class="input-row"><input type="email" id="email" name="email" placeholder="Enter your email address" autocomplete="email" required aria-describedby="form-message"><button class="button" type="submit">Join Waitlist <span aria-hidden="true">→</span></button></div>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section faq-section container" id="faq" aria-labelledby="faq-title">
+      <div class="faq-heading reveal"><span class="section-kicker">QUESTIONS & ANSWERS</span><h2 id="faq-title">Frequently asked questions.</h2></div>
+      <div class="faq-list reveal">
+        <article class="faq-item"><h3><button type="button" aria-expanded="true"><span>What is Spendly?</span><i aria-hidden="true">−</i></button></h3><div class="faq-answer"><p>Spendly is a fictional student budgeting platform that helps you understand spending and build better financial habits.</p></div></article>
+        <article class="faq-item"><h3><button type="button" aria-expanded="false"><span>Is Spendly free to use?</span><i aria-hidden="true">+</i></button></h3><div class="faq-answer" hidden><p>A free plan and an illustrative Pro plan are included in this design concept.</p></div></article>
+        <article class="faq-item"><h3><button type="button" aria-expanded="false"><span>Can I track all my expenses?</span><i aria-hidden="true">+</i></button></h3><div class="faq-answer" hidden><p>The proposed platform is designed to organize everyday expenses and classify your spending.</p></div></article>
+        <article class="faq-item"><h3><button type="button" aria-expanded="false"><span>How do savings goals work?</span><i aria-hidden="true">+</i></button></h3><div class="faq-answer" hidden><p>You set a target amount and track deposits and progress toward the goal over time.</p></div></article>
+        <article class="faq-item"><h3><button type="button" aria-expanded="false"><span>When will Spendly launch?</span><i aria-hidden="true">+</i></button></h3><div class="faq-answer" hidden><p>A launch date has not been set. This landing page demonstrates the fictional product and waitlist experience.</p></div></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand" href="#top"><span class="brand-symbol" aria-hidden="true">S</span><span>Spendly</span></a><p>A simple, smarter way for students to understand and manage their money.</p></div>
+      <nav aria-label="Footer navigation"><strong>Explore</strong><a href="#features">Features</a><a href="#how-it-works">How It Works</a><a href="#pricing">Pricing</a></nav>
+      <nav aria-label="General information"><strong>Spendly</strong><a href="#faq">FAQ</a><a href="mailto:hello@spendly.example">Contact</a></nav>
+    </div>
+    <div class="container footer-bottom"><p>© 2026 Spendly. A fictional FATEMSA Bootcamp project.</p><a href="#top">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>

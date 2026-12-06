@@ -4,6 +4,7 @@ import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar.jsx";
 import Home from "./pages/Home.jsx";
 import Playground from "./pages/Playground.jsx";
+import ContactUS from "./pages/ContactUS.jsx";
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/playground" element={<Playground />} />
+        <Route path="/contact-us" element={<ContactUS />} />
       </Routes>
     </div>
   );
