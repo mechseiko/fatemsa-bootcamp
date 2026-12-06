@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kobo: budgeting that fits student life</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="./style.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('kt');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<filter id="lg" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="3" result="b"/><feTurbulence type="fractalNoise" baseFrequency=".012 .02" numOctaves="2" seed="4" result="n"/><feGaussianBlur in="n" stdDeviation="2" result="nb"/><feDisplacementMap in="b" in2="nb" scale="38" xChannelSelector="R" yChannelSelector="G"/></filter>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.3"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h13v4"/><path d="M3 7v11a2 2 0 0 0 2 2h14a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1H5a2 2 0 0 1-2-2z"/><circle cx="16.5" cy="14.5" r="1"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6.5 6.5 0 0 1 3.5 6"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 8 8 9 4.8-1 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-pct" viewBox="0 0 24 24"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+</svg>
+
+<nav class="nav glass" id="nav" aria-label="Main">
+  <a class="brand" href="#home" aria-label="Kobo home"><span class="mk"><svg class="i"><use href="#i-wallet"/></svg></span><span class="bt">Kobo</span></a>
+  <div class="links">
+    <a class="ni on" href="#home" aria-label="Home" title="Home"><svg class="i"><use href="#i-home"/></svg><span>Home</span></a>
+    <a class="ni" href="#features" aria-label="Features" title="Features"><svg class="i"><use href="#i-grid"/></svg><span>Features</span></a>
+    <a class="ni" href="#pricing" aria-label="Pricing" title="Pricing"><svg class="i"><use href="#i-tag"/></svg><span>Pricing</span></a>
+    <a class="ni glass pri" href="#join" aria-label="Join the waitlist" title="Join the waitlist"><svg class="i"><use href="#i-mail"/></svg><span>Join</span></a>
+    <button class="ni tg" id="tg" type="button" aria-label="Toggle dark mode" title="Toggle dark mode"><svg class="i moon"><use href="#i-moon"/></svg><svg class="i sun"><use href="#i-sun"/></svg></button>
+  </div>
+</nav>
+
+<main>
+<section class="hero" id="home"><div class="wrap">
+  <span class="pill"><i class="dot"></i>Waitlist open. <b class="count">2,431</b> students already in line</span>
+  <h1>Make your allowance last the whole semester.</h1>
+  <p class="lead">Kobo is the budgeting app built for student money: irregular income, shared rent, and a weakness for jollof at midnight. Plan it, split it, stay ahead of it.</p>
+  <div class="slot"></div>
+  <div class="card hc rv">
+    <div class="row"><div><small>Week 12 of the fall semester</small><b class="big">₦12,840</b><small>left to spend, on track</small></div><span class="tag">+₦1,400 vs plan</span></div>
+    <div class="bl"><span>Food</span><div class="bar"><i style="--w:62%"></i></div><b>62%</b></div>
+    <div class="bl"><span>Transport</span><div class="bar"><i style="--w:38%"></i></div><b>38%</b></div>
+    <div class="bl"><span>Fun</span><div class="bar"><i style="--w:85%"></i></div><b>85%</b></div>
+  </div>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <div class="sec-h rv"><h2>Everything a student budget actually needs</h2><p>No spreadsheets, no guilt trips. Just clear answers to “can I afford this?”</p></div>
+  <div class="bento">
+    <article class="card s4 rv"><div class="ico"><svg class="i"><use href="#i-wallet"/></svg></div><h3>Smart envelopes</h3><p>Split every allowance or stipend into food, transport, fun and books. Kobo nudges you before an envelope runs dry.</p><div class="cols" aria-hidden="true"><i style="--h:45%"></i><i style="--h:70%"></i><i style="--h:35%"></i><i style="--h:85%"></i><i style="--h:55%"></i><i style="--h:95%"></i><i style="--h:60%"></i></div></article>
+    <article class="card hot s2 rv"><div class="ico" style="background:rgba(255,255,255,.2);color:#fff"><svg class="i"><use href="#i-target"/></svg></div><b class="big">42 days</b><h3 style="margin-top:.3rem">Allowance runway</h3><p>See exactly how long your money lasts at today’s pace.</p></article>
+    <article class="card s2 rv"><div class="ico"><svg class="i"><use href="#i-users"/></svg></div><h3>Split bills</h3><p>Rent, data and groceries shared with flatmates, settled in a tap.</p><div class="av" aria-hidden="true"><b style="--h:222">TO</b><b style="--h:212">AD</b><b style="--h:232">MK</b><b style="--h:200">+3</b></div></article>
+    <article class="card s2 rv"><div class="ico"><svg class="i"><use href="#i-pct"/></svg></div><h3>Student deals</h3><p>Verified discounts on software, transport and food, matched to your spending.</p><span class="disc">−30%</span></article>
+    <article class="card s2 rv"><div class="ico"><svg class="i"><use href="#i-shield"/></svg></div><h3>Private by design</h3><p>Read-only bank access, encrypted on your device. We never sell your data.</p></article>
+    <article class="card s6 jar rv"><div><div class="ico"><svg class="i"><use href="#i-target"/></svg></div><h3>Goal jars</h3><p>Save for a laptop, a flight home or next term’s fees with small automatic top-ups.</p></div>
+      <div><small>Laptop fund · ₦62,000 of ₦90,000</small><div class="bar"><i style="--w:69%"></i></div><small>Flight home · ₦21,000 of ₦45,000</small><div class="bar"><i style="--w:47%"></i></div><small>Next term’s fees · ₦138,000 of ₦150,000</small><div class="bar"><i style="--w:92%"></i></div></div></article>
+  </div>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+  <div class="sec-h rv"><h2>Pricing that respects a student budget</h2><p>Start free. Upgrade only when Kobo has earned it.</p></div>
+  <div class="price">
+    <article class="card plan rv"><h3>Starter</h3><div class="amt">₦0<small> / forever</small></div><p>For getting your first budget in order.</p>
+      <ul><li><svg class="i"><use href="#i-check"/></svg>3 spending envelopes</li><li><svg class="i"><use href="#i-check"/></svg>Weekly runway forecast</li><li><svg class="i"><use href="#i-check"/></svg>CSV and bank import</li></ul>
+      <a class="btn glass" href="#join">Join the waitlist</a></article>
+    <article class="card plan pop rv"><span class="mp glass">Most popular</span><h3>Plus</h3><div class="amt">₦1,000<small> / month</small></div><p>Everything you need to run your money on autopilot.</p>
+      <ul><li><svg class="i"><use href="#i-check"/></svg>Unlimited envelopes</li><li><svg class="i"><use href="#i-check"/></svg>Bill splitting for up to 8 people</li><li><svg class="i"><use href="#i-check"/></svg>Goal jars with auto top-ups</li><li><svg class="i"><use href="#i-check"/></svg>Student deal alerts</li></ul>
+      <a class="btn glass wht" href="#join">Get early access</a></article>
+    <article class="card plan rv"><h3>Campus</h3><div class="amt">₦3,000<small> / month</small></div><p>For flats, societies and group projects.</p>
+      <ul><li><svg class="i"><use href="#i-check"/></svg>Everything in Plus</li><li><svg class="i"><use href="#i-check"/></svg>Shared household budget</li><li><svg class="i"><use href="#i-check"/></svg>Treasurer mode for societies</li></ul>
+      <a class="btn glass" href="#join">Join the waitlist</a></article>
+  </div>
+  <p class="note rv">Waitlist members get their first 3 months of Plus free.</p>
+</div></section>
+
+<section id="join"><div class="wrap"><div class="join rv">
+  <h2>Be first through the door.</h2>
+  <p class="l">Drop your email and we’ll invite you when your campus opens. No spam, one email when it’s your turn.</p>
+  <div class="slot"></div>
+</div></div></section>
+</main>
+
+<div class="wrap"><footer class="foot glass">
+  <div><a class="brand" href="#home"><span class="mk"><svg class="i"><use href="#i-wallet"/></svg></span>Kobo</a><p>Budgeting that fits student life. A fictional app for a demo page.</p></div>
+  <nav class="fl" aria-label="Footer"><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#join">Join</a></nav>
+  <small>© 2026 Kobo Labs. Made for students, by students.</small>
+</footer></div>
+
+<template id="wf"><form class="wl" novalidate><div class="fld"><label class="sr">Email address</label><input type="email" name="email" placeholder="you@university.edu" autocomplete="email" inputmode="email" aria-describedby="m"><button class="btn glass pri" type="submit"><span>Join the waitlist</span></button></div><p class="msg" role="status" aria-live="polite"></p></form></template>
+
+<script src="./app.js"></script>
+</body>
+</html>
