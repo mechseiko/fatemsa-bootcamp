@@ -18,7 +18,7 @@ function Home() {
       <div className="row">
         {/* .map() turns each lesson into a <LessonCard />. React needs a unique "key" to track each item in a list. */}
         {lessons.map((lesson) => (
-          <LessonCard key={lesson.id} title={lesson.title} session={lesson.session} summary={lesson.summary} />
+          <LessonCard key={lesson.id} number={lesson.id} title={lesson.title} session={lesson.session} summary={lesson.summary} />
         ))}
       </div>
     </main>

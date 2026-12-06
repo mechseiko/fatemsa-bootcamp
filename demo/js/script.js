@@ -75,7 +75,7 @@ textBox.addEventListener("input", function () {
 // SECTION 5: MINI TO-DO LIST
 // The array is the "state". render() redraws the list from the array every time.
 // ============================================================
-let tasks = [{ text: "Learn HTML", done: true }, { text: "Learn JavaScript", done: false }];
+let tasks = [];
 
 function render() {
   const list = document.getElementById("todo-list");
@@ -124,7 +124,7 @@ async function getWeather() {
     const url = "https://api.open-meteo.com/v1/forecast?latitude=7.38&longitude=3.95&current=temperature_2m&timezone=Africa%2FLagos";
     const response = await fetch(url);        // await = wait for the server to answer
     const data = await response.json();       // turn the reply into a JavaScript object
-    out.textContent = "Ibadan right now: " + data.current.temperature_2m + " degrees C";
+    out.textContent = "Ibadan right now: " + data.current.time + " degrees C";
   } catch (error) {
     out.textContent = "Could not load the weather. Check your internet and try again."; // friendly error
   }

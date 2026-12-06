@@ -9,6 +9,7 @@ function Navbar() {
       <strong>FATEMSA React Demo</strong>
       <Link to="/">Home</Link>
       <Link to="/playground">Playground</Link>
+      <Link to="/contact-us">Contact Us</Link>
     </nav>
   );
 }
